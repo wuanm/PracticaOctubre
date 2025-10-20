@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playwrite+MX+Guides&family=Qwitcher+Grypen:wght@400;700&display=swap" rel="stylesheet">
+    <title>Invitación de Quince Años - [Nombre de la Quinceañera]</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="extras.css">
+    </head>
+
+
+<body>
+    <div class="contenedor-portada">
+        <img class="tarjetero" id="tarjetero" src="imagenes/invitacion.jpg" alt="tarjetero" >
+
+    <div class="overlay">
+        <h1>[Nombre de la Quinceañera]</h1>
+        <p class="titulo">Mis Quince Años</p>
+        <p class="mensaje">Te vi dar tus primeros pasos... Hoy das otros, más firmes, más tuyos. No soy quien te guía, solo quien te acompaña.</p>
+        <button id="botonInicio" class="boton-portada">Ver Invitación</button>
+    </div>
+    </div>
+
+
+
+
+
+
+    <div class="contenedor-total">
+
+    <header class="hero">
+       <audio id="miAudio" src="musica/muchacho.mp3">  </audio>
+       
+    </header>
+
+   
+
+    <main>
+           <div class="contenedor-boton">
+           <Button class="buton" id="botonDetenerMusica"></Button>
+           </div>
+        <section class="countdown-section">
+            <h2 id="countdown-title">Falta poco para la gran fiesta</h2>
+            <div id="countdown">
+                </div>
+        </section>
+
+        <section class="details-section">
+            <h2>Detalles del Evento</h2>
+            <div class="event-details">
+                <p><strong>Fecha:</strong> 2025-08-20</p>
+                <p><strong>Hora:</strong> 8:00 PM</p>
+                <p><strong>Duración:</strong> 5 horas</p>
+            </div>
+        </section>
+
+        <section class="location-section">
+            <h2>Lugar del Evento</h2>
+            <p>[Nombre del lugar]</p>
+            <p>[Dirección del lugar]</p>
+            <a href="https://maps.app.goo.gl/VkAzLy8TZHYeGTFF8" target="_blank" class="map-link">Ver en mapa</a>
+        </section>
+
+       
+        <section class="gallery-section">
+            <h2>Galería de Fotos</h2>
+            <div class="gallery">
+                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT8SwGcULoNEmh6yw4g_rh81G0YdnpdcaYEAQ&s" alt="Foto de la quinceañera 1" >
+                <img src="https://www.estudiotahmek.com/wp-content/uploads/2022/07/Paquete-de-Fotos-de-XV-An%CC%83os-Estudio-Tahmek.jpg" alt="Foto de la quinceañera 2" >
+                <img src="https://cdn3.creacionesmaylin.com/22697-large_default/vestido-de-xv-anos-mariam.jpg" alt="Foto de la quinceañera 3" >
+                <img src="https://i.pinimg.com/736x/30/c7/9a/30c79a59c4de8fd97958d7d62666c1b1.jpg" alt="Foto de la quinceañera 4" >
+
+                </div>
+        </section>
+
+        <section class="rsvp-section">
+            <h2>Confirma tu asistencia</h2>
+            <p>Por favor, confirma tu asistencia antes del 2025-08-23T20:00:00.</p>
+            <form id="rsvp-form">
+                <input type="text" name="name" placeholder="Tu nombre" required id="name">
+                <input type="number" name="guests"  placeholder="Número de invitados de 1 a 4" min="1" max="4" required id="guests">
+                <button id="confirmacion"type="submit">Confirmar</button>
+            </form>
+        </section>
+    </main>
+    </div>
+    <button id="resetLocalStorage">Reiniciar confirmación</button>
+
+
+    <footer>
+        <p><b>[Nombre de la Quinceañera]</b></p>
+        <p>&copy; <b>Quince Años</b> 2025</p>
+
+    </footer>
+
+    <script src="script.js"></script>
+    
+</body>
+</html>
